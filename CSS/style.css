@@ -1,0 +1,47 @@
+.here {
+    width: 300px;
+    height: 300PX;
+    background-color: rgb(170, 211, 211);
+
+    /* border-width: 10px;
+    border-color: rgb(95, 119, 165);
+    border-style: solid; (可以只用一行打完全部的)*/
+    /* solid實線框 inherit initial 沒用 把冒號刪掉在重打就可以重選  */
+    border: 10px solid rgb(108, 129, 173);
+    border-radius: 10px 10px 100px 10px;
+    /* 50%就變圓形或橢圓形、9999px變膠囊 (很大的數字)*/
+
+    font-size: 100px;
+    font-family: Helvetica, sans-serif;
+
+    padding: 30px 20px 10px 10px ;
+    /* 內距，調整文字在圖形內的位置 (上 右 下 左)順時針*/
+    margin: 100px;
+    /* 外距，調整圖形外的範圍 */
+
+    /* box-sizing: border-box; */
+
+    /* 避免把opadding及border涵蓋到寬度及高度 */
+
+}
+
+h1 {
+    font-size: 40px;
+    font-family: Helvetica, sans-serif;
+    border-left: 5px solid cornflowerblue;
+}
+
+.button {
+    display: inline;
+    font-size: 30px;
+    font-family: Helvetica, sans-serif;
+    color: aquamarine;
+    text-decoration: none;
+    background-color: black;
+    width: 200px;
+    height: 80px;
+    text-align: center;
+    padding-top: 10px;
+    box-sizing: border-box;
+
+}
